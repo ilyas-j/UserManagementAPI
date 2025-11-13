@@ -1,0 +1,8 @@
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.csproj.AssemblyReference.cache
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.AssemblyInfoInputs.cache
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.AssemblyInfo.cs
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.csproj.CoreCompileInputs.cache
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\dell\UserManagementAPI\obj\Debug\net9.0\UserManagementAPI.MvcApplicationPartsAssemblyInfo.cache

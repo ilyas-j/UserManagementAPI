@@ -1,0 +1,17 @@
+
+
+###
+
+GET http://localhost:5030/api/users
+
+###
+POST http://localhost:5030/api/users
+Content-Type: application/json
+
+{
+  "Name": "newuser",
+  "Email": "kk@dd.com"
+}
+
+###
+DELETE http://localhost:5030/api/users/3
